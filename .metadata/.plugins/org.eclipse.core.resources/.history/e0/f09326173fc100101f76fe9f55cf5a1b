@@ -1,0 +1,5 @@
+package com.tnsif.Admin_Service.repository;
+
+public class AdminRepository {
+
+}

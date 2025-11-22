@@ -1,0 +1,5 @@
+package com.tnsif.Admin_Service.entity;
+
+public class Admin {
+
+}
